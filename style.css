@@ -1,33 +1,106 @@
-body {
-    font-family: sans-serif;
+* {
     margin: 0;
-    padding: 20px;
-    background-color: #f4f4f4;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #090919, #171735, #251044);
+    color: white;
+    min-height: 100vh;
 }
 
 header {
     text-align: center;
-    margin-bottom: 30px;
+    padding: 60px 20px;
+    animation: fadeIn 1.2s ease;
+}
+
+header h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    background: linear-gradient(90deg, #00eaff, #b45cff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 15px;
+}
+
+header p {
+    color: #c5c5df;
+    font-size: 17px;
 }
 
 .gallery {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto 60px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
 }
 
 .video-card {
-    background: white;
-    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 15px;
     overflow: hidden;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    animation: fadeIn 1s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 35px rgba(0, 234, 255, 0.25);
 }
 
 .video-card video {
     width: 100%;
-    height: auto;
-    display: block;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #000;
+    border-radius: 14px;
 }
-body {
-    background-color: purple !important;
+
+.video-card h2 {
+    margin-top: 15px;
+    font-size: 19px;
+    color: #00eaff;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 40px 15px;
+    }
+
+    .gallery {
+        width: 92%;
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
 }
