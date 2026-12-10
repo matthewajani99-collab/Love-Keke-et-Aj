@@ -13,13 +13,13 @@
     <main class="gallery">
         <div class="video-card">
             <video controls>
-                <source src="b3f1ff54" type="video/mp4">
+                <source src="b1b687d0-ee2a-4d88-be5d-59af7d05c17f.mp4" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
         </div>
         <div class="video-card">
             <video controls>
-                <source src"b1b687d0" type="video/mp4">
+                <source src"b3f1ff54-56f4-4b03-8413-a289d945ff5f.mp4" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
         </div>
