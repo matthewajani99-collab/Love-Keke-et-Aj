@@ -28,3 +28,6 @@ header {
     height: auto;
     display: block;
 }
+body {
+    background-color: purple !important;
+}
